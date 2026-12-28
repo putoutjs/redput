@@ -58,13 +58,13 @@
     "node": ">=22"
   },
   "dependencies": {
+    "@putout/plugin-conditions": "^9.2.1",
     "@putout/plugin-declare": "^8.0.0",
     "@putout/plugin-declare-before-reference": "^10.1.0",
-    "@putout/plugin-conditions": "^9.2.1",
     "@putout/plugin-destructuring": "^2.1.1",
     "@putout/plugin-esm": "^10.0.0",
     "@putout/plugin-maybe": "^5.1.0",
-    "@putout/plugin-nodejs": "^21.0.0",
+    "@putout/plugin-nodejs": "^22.2.0",
     "@putout/plugin-optional-chaining": "^3.0.1",
     "@putout/plugin-putout": "^29.0.0",
     "@putout/plugin-types": "^10.6.0",
