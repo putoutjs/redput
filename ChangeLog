@@ -1,3 +1,11 @@
+2026.12.29, v4.10.0
+
+feature:
+- fc8ce9c redput: eslint-plugin-putout v32.3.0
+- d9cd6e5 redput: @putout/test v16.1.0
+- 00ae769 redput: @putout/plugin-nodejs v22.2.0
+- 0484d50 redput: compile-rule: nodejs/declare: add
+
 2026.09.27, v4.9.4
 
 feature:
